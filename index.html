@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Chat Mockup</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="avatar">A</div>
+            <div class="user-info">
+                <h2>Affan</h2>
+                <p>Online</p>
+            </div>
+        </header>
+
+        <!-- Chat Window -->
+        <div class="chat-window">
+            
+            <!-- Received Message -->
+            <div class="message received">
+                <div class="bubble">
+                    Hi, How are you..?
+                </div>
+            </div>
+
+            <!-- Sent Message -->
+            <div class="message sent">
+                <div class="bubble">
+                    Hello, I'm fine what about you..?
+                </div>
+            </div>
+            
+            <!-- Received Message -->
+            <div class="message received">
+                <div class="bubble">
+                    I'm also good, How's your day going?
+                </div>
+            </div>
+
+            <!-- Sent Message -->
+            <div class="message sent">
+                <div class="bubble">
+                    Good.
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer (Non-functional) -->
+        <footer class="chat-footer">
+            <input type="text" placeholder="Send a message...">
+            <!-- 
+                Using an inline SVG for the send icon.
+                This is non-functional without JavaScript. 
+            -->
+            <button title="Send">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                </svg>
+            </button>
+        </footer>
+
+    </div>
+
+</body>
+</html>
